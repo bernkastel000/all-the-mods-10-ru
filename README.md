@@ -33,8 +33,6 @@ All the Mods 10 объединяет технические, магически�
 
 [![All the Mods 10 - русский перевод · кадр 2](./02-02-creative-chapter.png)](./02-02-creative-chapter.png)
 
-[![All the Mods 10 - русский перевод · кадр 3](./03-04-jei-search.png)](./03-04-jei-search.png)
-
 [![All the Mods 10 - русский перевод · кадр 4](./04-01-remote-quest.png)](./04-01-remote-quest.png)
 
 [![All the Mods 10 - русский перевод · кадр 5](./05-01-menu.png)](./05-01-menu.png)
